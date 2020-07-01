@@ -17,6 +17,7 @@ $ cp bin/libassimp.so <project>/android/app/src/main/jniLibs/<abi>
 - https://developer.android.com/studio/projects/gradle-external-native-builds
 
 ```gradle
+// android/app/build.gradle
 android {
     // ...
 
