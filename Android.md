@@ -1,17 +1,3 @@
-# Manual
-
-- https://github.com/assimp/assimp
-- https://developer.android.com/ndk/guides/cmake
-- https://developer.android.com/studio/projects/gradle-external-native-builds#jniLibs
-
-```bash
-$ cmake -DCMAKE_TOOLCHAIN_FILE=<ndk>/build/cmake/android.toolchain.cmake -DANDROID_NDK=<ndk> -DANDROID_ABI=arm64-v8a -DCMAKE_BUILD_TYPE=Release
-# remove -g (ANDROID_COMPILER_FLAGS defined in <ndk>/build/cmake/android.toolchain.cmake)
-$ for f in $(find . -name flags.make); do sed -i 's/-g -DANDROID/-DANDROID/g' $f; done
-$ make -jN assimp
-$ cp bin/libassimp.so <project>/android/app/src/main/jniLibs/<abi>
-```
-
 # Studio/Gradle
 
 - https://developer.android.com/studio/projects/gradle-external-native-builds
@@ -43,3 +29,17 @@ android {
         }
     }
 }
+
+# Manual
+
+- https://github.com/assimp/assimp
+- https://developer.android.com/ndk/guides/cmake
+- https://developer.android.com/studio/projects/gradle-external-native-builds#jniLibs
+
+```bash
+$ cmake -DCMAKE_TOOLCHAIN_FILE=<ndk>/build/cmake/android.toolchain.cmake -DANDROID_NDK=<ndk> -DANDROID_ABI=<abi> -DCMAKE_BUILD_TYPE=Release
+# remove -g (ANDROID_COMPILER_FLAGS defined in <ndk>/build/cmake/android.toolchain.cmake)
+$ for f in $(find . -name flags.make); do sed -i 's/-g -DANDROID/-DANDROID/g' $f; done
+$ make -jN assimp
+$ cp bin/libassimp.so <project>/android/app/src/main/jniLibs/<abi>
+```
