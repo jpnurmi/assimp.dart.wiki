@@ -1,4 +1,4 @@
-# Build [Assimp](https://github.com/assimp/assimp) on Android
+# Build [Assimp](https://github.com/assimp/assimp) for Android
 
 ## Studio/Gradle
 
