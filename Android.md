@@ -1,4 +1,6 @@
-# Studio/Gradle
+# Build [Assimp](https://github.com/assimp/assimp) on Android
+
+## Studio/Gradle
 
 - https://developer.android.com/studio/projects/gradle-external-native-builds
 
@@ -29,10 +31,10 @@ android {
         }
     }
 }
+```
 
-# Manual
+## Manual
 
-- https://github.com/assimp/assimp
 - https://developer.android.com/ndk/guides/cmake
 - https://developer.android.com/studio/projects/gradle-external-native-builds#jniLibs
 
